@@ -52,7 +52,7 @@ The following code defines Property Injection to `PetOwner2`.
 
 Where
 
-    class PetOwner: PersonType {
+    class PetOwner2: PersonType {
         var pet: AnimalType?
 
         init() { }
