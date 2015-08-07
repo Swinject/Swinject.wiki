@@ -4,5 +4,5 @@
 4. [Circular Dependencies](https://github.com/Swinject/Swinject/wiki/Circular-Dependencies)
 5. [Container Hierarchy](https://github.com/Swinject/Swinject/wiki/Container-Hierarchy)
 6. [Object Scopes](https://github.com/Swinject/Swinject/wiki/Object-Scopes)
-7. [Storyboard](https://github.com/Swinject/Swinject/wiki/Storyboard)
-8. [Misc](https://github.com/Swinject/Swinject/wiki/Misc)
+7. [Misc](https://github.com/Swinject/Swinject/wiki/Misc)
+8. [Storyboard](https://github.com/Swinject/Swinject/wiki/Storyboard)
