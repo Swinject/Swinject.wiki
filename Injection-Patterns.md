@@ -103,3 +103,5 @@ Or you can use `initCompleted` callback instead of defining the injection in the
             let owner = p as! PetOwner3
             owner.setPet(r.resolve(AnimalType.self)!)
         }
+
+_[Next page: Circular Dependencies](https://github.com/Swinject/Swinject/wiki/Circular-Dependencies)_
