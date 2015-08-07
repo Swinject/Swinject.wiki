@@ -51,18 +51,16 @@ If a storyboard has more than a view controller with the same type, dependencies
 
     let container = Container()
     container.registerForStoryboard(AnimalViewController.self, name: "cat") {
-        r, c in
-        c.animal = r.resolve(AnimalType.self, name: "mimi")
+        r, c in c.animal = r.resolve(AnimalType.self, name: "mimi")
     }
     container.registerForStoryboard(AnimalViewController.self, name: "dog") {
-        r, c in
-        c.animal = r.resolve(AnimalType.self, name: "hachi")
+        r, c in c.animal = r.resolve(AnimalType.self, name: "hachi")
     }
-    container.register(AnimalType.self, name: "mimi") { _ in
-        Cat(name: "Mimi")
+    container.register(AnimalType.self, name: "mimi") {
+        _ in Cat(name: "Mimi")
     }
-    container.register(AnimalType.self, name: "hachi") { _ in
-        Dog(name: "Hachi")
+    container.register(AnimalType.self, name: "hachi") {
+        _ in Dog(name: "Hachi")
     }
 
 Then view controllers are instantiated with storyboard IDs similarly to the case without registration names.
