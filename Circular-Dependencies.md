@@ -68,3 +68,5 @@ Here the both or either of the depending properties must be specified in the `in
 ## Initializer/Initializer Dependencies
 
 Not supported. This type of dependencies causes infinite recursive calls.
+
+_[Next page: Container Hierarchy](https://github.com/Swinject/Swinject/wiki/Container-Hierarchy)_
