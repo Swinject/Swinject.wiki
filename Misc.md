@@ -88,3 +88,5 @@ Then `PetOwner` class can get the dependency from the shared container.
     }
 
 This pattern is more like [Service Locator Pattern](https://en.wikipedia.org/wiki/Service_locator_pattern) although some people think [it is an anti pattern](http://stackoverflow.com/questions/22795459/is-servicelocator-anti-pattern).
+
+_[Next page: Storyboard](https://github.com/Swinject/Swinject/wiki/Storyboard)_
