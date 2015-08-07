@@ -29,4 +29,4 @@ This scope is also known as Singleton in other DI frameworks.
 
 In `ObjectScope.Hierarchy`, an instance provided by a container is not only shared within the container but also shared within its child containers.
 
-_[Next page: Storyboard](https://github.com/Swinject/Swinject/wiki/Storyboard)_
+_[Next page: Misc](https://github.com/Swinject/Swinject/wiki/Misc)_
