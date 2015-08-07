@@ -152,3 +152,5 @@ The following registrations can co-exist in a container because the types of arg
     container.register(AnimalType.self) { _, arg1, arg2 in
         Horse(name: arg2, running: arg1)
     }
+
+_[Next page: Injection Patterns](https://github.com/Swinject/Swinject/wiki/Injection-Patterns)_
