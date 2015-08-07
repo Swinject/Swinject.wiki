@@ -15,3 +15,5 @@ In contrast, service types registered to a child container are not resolved in i
 
     let cat = parentContainer.resolve(AnimalType.self)
     print(cat == nil) // prints "true"
+
+_[Next page: Object Scopes](https://github.com/Swinject/Swinject/wiki/Object-Scopes)_
